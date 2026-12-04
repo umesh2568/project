@@ -1,0 +1,59 @@
+/* 1. Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Global page styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+/* 3. Headings and text */
+h1 {
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+/* 4. Links */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* 5. Styling inline and block code snippets */
+code {
+  font-family: "Courier New", Courier, monospace;
+  background-color: #eeeeee;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+pre {
+  background-color: #222222;
+  color: #f8f8f2;
+  padding: 16px;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-bottom: 16px;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
+
